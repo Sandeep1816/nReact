@@ -1,0 +1,42 @@
+
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid black;
+    padding: 4px;
+
+}
+/* .logo {
+  
+    justify-content: space-between;
+} */
+.logo > img {
+    width: 100px;
+    height: 100px;
+}
+
+.nav-items > ul {
+    display: flex;
+  
+}
+
+.nav-items > ul > li{
+   list-style: none;
+     margin-right: 20px;
+
+}
+
+.res-border {
+    width: 200px;
+    height: 350px;
+    padding: 3px;
+    background-color: lightslategrey;
+
+}
+.res-border:hover {
+    border: 1px solid black;
+
+   
+    
+}

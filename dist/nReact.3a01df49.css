@@ -1,0 +1,32 @@
+.nav {
+  border: 1px solid #000;
+  justify-content: space-between;
+  padding: 4px;
+  display: flex;
+}
+
+.logo > img {
+  width: 100px;
+  height: 100px;
+}
+
+.nav-items > ul {
+  display: flex;
+}
+
+.nav-items > ul > li {
+  margin-right: 20px;
+  list-style: none;
+}
+
+.res-border {
+  background-color: #789;
+  width: 200px;
+  height: 350px;
+  padding: 3px;
+}
+
+.res-border:hover {
+  border: 1px solid #000;
+}
+/*# sourceMappingURL=nReact.3a01df49.css.map */
