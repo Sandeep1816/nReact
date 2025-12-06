@@ -22,11 +22,27 @@
 .res-border {
   background-color: #789;
   width: 200px;
-  height: 350px;
+  height: 300px;
+  margin: 10px;
   padding: 3px;
 }
 
 .res-border:hover {
   border: 1px solid #000;
+}
+
+.res-img {
+  width: 190px;
+  height: auto;
+}
+
+.res-img > img {
+  width: 190px;
+  height: 150px;
+}
+
+.res-card {
+  grid-template-columns: auto auto auto auto auto;
+  display: grid;
 }
 /*# sourceMappingURL=nReact.3a01df49.css.map */

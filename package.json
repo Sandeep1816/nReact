@@ -2,7 +2,7 @@
   "name": "nReact",
   "version": "1.0.0",
   "scripts": {
-    "start": "parcel app.js",
+    "start": "parcel index.html",
     "build": "parcel build app.js"
    
   },
